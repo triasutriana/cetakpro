@@ -1,0 +1,34 @@
+/* Custom styles for Foto Collase */
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+#canvas-container {
+    position: relative;
+    transform-origin: center center;
+    transition: transform 0.2s ease-out;
+}
+
+.template-thumb {
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.template-thumb:hover {
+    border-color: #0ea5e9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px -1px rgba(14, 165, 233, 0.1), 0 2px 4px -1px rgba(14, 165, 233, 0.06);
+}
+
+.dropzone-active {
+    border-color: #0ea5e9 !important;
+    background-color: #f0f9ff !important;
+}
+
+.img-thumb {
+    cursor: grab;
+}
+.img-thumb:active {
+    cursor: grabbing;
+}

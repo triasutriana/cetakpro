@@ -1,0 +1,76 @@
+/* Base Styling for Glassmorphism & UI Elements */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.font-heading {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Range Sliders */
+input[type=range] {
+    -webkit-appearance: none;
+    background: transparent;
+    height: 4px;
+    border-radius: 4px;
+    background-color: #e2e8f0;
+}
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background: #3b82f6;
+    cursor: pointer;
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 1), 0 0 0 4px #3b82f6;
+    transition: all 0.2s;
+}
+input[type=range]::-webkit-slider-thumb:hover {
+    transform: scale(1.1);
+}
+
+/* Active Tab Styles */
+.tab-btn {
+    transition: all 0.3s;
+}
+.tab-btn.active {
+    font-weight: 700;
+}
+
+/* SVG Rendering optimization */
+#stamp-svg {
+    /* Prevent text selection */
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+/* Ensure font files are loaded when rendering SVG */
+@font-face {
+    font-family: 'Arial';
+    src: local('Arial');
+}
+@font-face {
+    font-family: 'Arial Black';
+    src: local('Arial Black');
+}
+@font-face {
+    font-family: 'Impact';
+    src: local('Impact');
+}

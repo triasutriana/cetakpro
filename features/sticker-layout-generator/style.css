@@ -1,0 +1,18 @@
+@media print {
+    body > * { display: none !important; }
+    #app, .no-print { display: none !important; }
+    
+    body {
+        margin: 0 !important;
+        padding: 0 !important;
+        background-color: #fff !important;
+    }
+
+    #print-area {
+        display: block !important;
+        position: absolute;
+        top: 0; left: 0;
+        width: 100%;
+        margin: 0; padding: 0;
+    }
+}

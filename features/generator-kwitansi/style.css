@@ -1,0 +1,55 @@
+/* style.css */
+.font-sans { font-family: 'Inter', sans-serif; }
+.font-heading { font-family: 'Outfit', sans-serif; }
+.font-mono { font-family: 'JetBrains Mono', monospace; }
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* Paper Style for Kwitansi Preview */
+.kwitansi-bg {
+    background-color: #fdfbf7; /* Slightly warm off-white paper color */
+    border-radius: 8px;
+}
+
+/* Print CSS */
+@media print {
+    @page {
+        size: A4 landscape;
+        margin: 0;
+    }
+    
+    body {
+        background: none !important;
+        background-color: white !important;
+        color: black !important;
+    }
+
+    .print-hidden {
+        display: none !important;
+    }
+
+    .print-area-wrapper {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        display: block !important;
+    }
+
+    #kwitansi-paper {
+        box-shadow: none !important;
+        border: none !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin-top: 2cm !important; /* Some top margin for print */
+    }
+
+    /* Print forces exact colors to avoid stripping background */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        color-adjust: exact !important;
+    }
+}

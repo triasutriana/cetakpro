@@ -1,0 +1,8 @@
+#drop-zone.dragover {
+    border-color: #8b5cf6;
+    background-color: #f5f3ff;
+}
+
+#drop-zone.dragover #drop-icon {
+    transform: translateY(-10px);
+}

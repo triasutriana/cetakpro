@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Jangan redirect jika yang diakses adalah direktori atau file yang sudah ada (seperti gambar, css, dll)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+
+# Jika file .php dengan nama tersebut ada, maka arahkan secara internal
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.*)$ $1.php [L]

@@ -1,0 +1,28 @@
+/* style.css */
+.font-sans { font-family: 'Inter', sans-serif; }
+.font-heading { font-family: 'Outfit', sans-serif; }
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* Color Picker input styling fix */
+input[type="color"]::-webkit-color-swatch-wrapper {
+    padding: 0;
+}
+input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: 4px;
+}
+
+#qrcode img {
+    margin: 0 auto;
+    display: block;
+}
+
+#qrcode canvas {
+    margin: 0 auto;
+    display: block;
+}

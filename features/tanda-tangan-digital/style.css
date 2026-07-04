@@ -1,0 +1,57 @@
+/* style.css */
+.font-sans { font-family: 'Inter', sans-serif; }
+.font-heading { font-family: 'Outfit', sans-serif; }
+
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+}
+
+/* Color Buttons */
+.color-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.color-btn:hover {
+    transform: scale(1.1);
+}
+
+.color-btn.active {
+    transform: scale(1.1);
+    box-shadow: 0 0 0 2px #0f172a, 0 0 0 4px #60a5fa, inset 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Custom Slider */
+.custom-slider {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 3px;
+    outline: none;
+}
+
+.custom-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #60a5fa; /* blue-400 */
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(96, 165, 250, 0.5);
+    border: 2px solid #1e293b;
+    transition: transform 0.1s;
+}
+
+.custom-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.2);
+}
+
+/* Transparency Background Pattern inside Tailwind class bg-[url('...')] handles the checkerboard */

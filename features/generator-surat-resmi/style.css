@@ -1,0 +1,110 @@
+/* Base styles */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+/* Custom scrollbar for light mode */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #f1f5f9; 
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #cbd5e1; 
+    border-radius: 10px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8; 
+}
+
+/* Print specific styles */
+@media print {
+    body {
+        background-color: white !important;
+    }
+    .no-print {
+        display: none !important;
+    }
+    .print-container {
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+        max-width: none !important;
+        box-shadow: none !important;
+    }
+    .page-break {
+        page-break-before: always;
+    }
+    ::-webkit-scrollbar {
+        display: none;
+    }
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+    .a4-paper {
+        box-shadow: none !important;
+        margin: 0 !important;
+        padding: 20mm 20mm 20mm 25mm !important;
+        width: 100% !important;
+        min-height: auto !important;
+    }
+}
+
+/* A4 Paper Styling for Preview */
+.a4-paper {
+    width: 210mm;
+    min-height: 297mm;
+    background: white;
+    padding: 20mm 20mm 20mm 25mm; /* Top, Right, Bottom, Left */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    margin: 0 auto;
+    font-family: Arial, Helvetica, sans-serif;
+    color: black;
+    font-size: 11pt;
+    line-height: 1.5;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CSS Khusus saat proses export PDF berjalan */
+.exporting-pdf {
+    gap: 0 !important;
+    background-color: transparent !important;
+}
+.exporting-pdf .a4-paper {
+    box-shadow: none !important;
+    margin: 0 !important;
+    min-height: 296mm !important;
+}
+
+/* Format untuk konten HTML hasil AI dalam PDF */
+.custom-html-content p {
+    margin-bottom: 0.5em;
+    text-align: justify;
+}
+.custom-html-content ul {
+    list-style-type: disc;
+    margin-left: 2em;
+    margin-bottom: 1em;
+}
+.custom-html-content ol {
+    list-style-type: decimal;
+    margin-left: 2em;
+    margin-bottom: 1em;
+}
+.custom-html-content li {
+    margin-bottom: 0.3em;
+    text-align: justify;
+}
+.custom-html-content table {
+    width: 100%;
+    margin-bottom: 1em;
+}
+.custom-html-content td {
+    vertical-align: top;
+    padding-bottom: 0.2em;
+}

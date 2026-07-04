@@ -1,0 +1,3 @@
+# Mencegah akses publik ke file database (.sql)
+Order allow,deny
+Deny from all

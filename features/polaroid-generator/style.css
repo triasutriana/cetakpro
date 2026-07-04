@@ -1,0 +1,28 @@
+/* Custom scrollbar for photo list */
+.scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 20px;
+}
+
+/* Modal Transitions */
+#crop-modal.fade-in #crop-modal-backdrop {
+    opacity: 1;
+}
+#crop-modal.fade-in #crop-modal-content {
+    opacity: 1;
+    transform: scale(1);
+}
+
+#info-modal.fade-in #info-modal-backdrop {
+    opacity: 1;
+}
+#info-modal.fade-in #info-modal-content {
+    opacity: 1;
+    transform: scale(1);
+}

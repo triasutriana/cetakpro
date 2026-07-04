@@ -1,0 +1,21 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+error_log.txt
+*.log
+
+# Ignore large backup/zip files
+*.zip
+*.tar.gz
+*.sql
+
+# Ignore temporary/scratch folders
+scratch/
+
+# Ignore user uploads but keep the directory structure
+uploads/tools/*
+!uploads/tools/index.html
+uploads/templates/*
+!uploads/templates/index.html
